@@ -1,4 +1,4 @@
-name: HSV TV-Kalender aktualisieren
+﻿name: HSV TV-Kalender aktualisieren
 on:
   schedule:
     - cron: "17 5,11,17 * * *"   # 3x taeglich (UTC)
@@ -9,7 +9,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Feed bauen
         shell: pwsh
         run: ./build-feed.ps1 -OutDir ./docs
