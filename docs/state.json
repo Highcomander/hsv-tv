@@ -1,32 +1,32 @@
 {
-    "5881254":  {
-                    "team":  "HSV",
-                    "name":  "Hamburger SV vs Schalke 04",
-                    "start":  "2026-12-11T19:30:00.000Z",
-                    "url":  "https://www.fotmob.com/matches/hamburger-sv-vs-schalke-04/3au4cg#5881254",
-                    "tv":  [
-                               "Sky Top Event",
-                               "WOW",
-                               "RTL+",
-                               "Sky Showcase",
-                               "Sky Bundesliga",
-                               "Sky Bundesliga UHD",
-                               "Sky Bundesliga 1",
-                               "RTL",
-                               "Sky Sport News"
-                           ],
-                    "seen":  "2026-12-07T10:50:56.3158477Z"
-                },
-    "5934580":  {
-                    "team":  "HSV Frauen",
-                    "name":  "TSG 1899 Hoffenheim (W) vs Hamburger SV (W)",
-                    "start":  "2026-12-12T13:00:00.000Z",
-                    "url":  "https://www.fotmob.com/matches/tsg-1899-hoffenheim-vs-hamburger-sv/ya47iquw#5934580",
-                    "tv":  [
-                               "DAZN Deutschland",
-                               "Magenta Sport",
-                               "OneFootball Deutschland"
-                           ],
-                    "seen":  "2026-12-07T10:50:56.2871190Z"
-                }
+  "5881254": {
+    "team": "HSV",
+    "name": "Hamburger SV vs Schalke 04",
+    "start": "2026-12-11T19:30:00Z",
+    "url": "https://www.fotmob.com/matches/hamburger-sv-vs-schalke-04/3au4cg#5881254",
+    "tv": [
+      "Sky Top Event",
+      "WOW",
+      "RTL+",
+      "Sky Showcase",
+      "Sky Bundesliga",
+      "Sky Bundesliga UHD",
+      "Sky Bundesliga 1",
+      "RTL",
+      "Sky Sport News"
+    ],
+    "seen": "2026-12-07T11:02:42.5134607Z"
+  },
+  "5934580": {
+    "team": "HSV Frauen",
+    "name": "TSG 1899 Hoffenheim (W) vs Hamburger SV (W)",
+    "start": "2026-12-12T13:00:00Z",
+    "url": "https://www.fotmob.com/matches/tsg-1899-hoffenheim-vs-hamburger-sv/ya47iquw#5934580",
+    "tv": [
+      "DAZN Deutschland",
+      "Magenta Sport",
+      "OneFootball Deutschland"
+    ],
+    "seen": "2026-12-07T11:02:42.4895673Z"
+  }
 }
