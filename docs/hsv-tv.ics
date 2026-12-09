@@ -8,15 +8,15 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:hsvtv-5881254@fotmob
-DTSTAMP:20261209T024313Z
+DTSTAMP:20261209T190406Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
-SUMMARY:TV HSV: WOW\, Sky\, RTL+
+SUMMARY:TV HSV: WOW\, RTL+\, Sky
 DESCRIPTION:HSV: Hamburger SV vs Schalke 04\n\nSender / Streams:\n- WOW -
- > https://www.wowtv.de/sport\n- Sky Showcase -> https://www.sky.de/sport\
- n- Sky Top Event -> https://www.sky.de/sport\n- Sky Bundesliga -> https:/
- /www.sky.de/sport\n- Sky Bundesliga UHD -> https://www.sky.de/sport\n- RT
- L+ -> https://plus.rtl.de\n- Sky Bundesliga 1 -> https://www.sky.de/sport
+ > https://www.wowtv.de/sport\n- RTL+ -> https://plus.rtl.de\n- Sky Showca
+ se -> https://www.sky.de/sport\n- Sky Top Event -> https://www.sky.de/spo
+ rt\n- Sky Bundesliga -> https://www.sky.de/sport\n- Sky Bundesliga UHD ->
+  https://www.sky.de/sport\n- Sky Bundesliga 1 -> https://www.sky.de/sport
  \n- RTL -> https://plus.rtl.de\n- Sky Sport News -> https://www.sky.de/sp
  ort\n\nQuelle: FotMob TV-Programm (ohne Gewaehr)\nhttps://www.fotmob.com/
  matches/hamburger-sv-vs-schalke-04/3au4cg#5881254
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsvtv-5934580@fotmob
-DTSTAMP:20261209T024313Z
+DTSTAMP:20261209T190406Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:TV HSV Frauen: OneFootball\, Magenta Sport\, DAZN
