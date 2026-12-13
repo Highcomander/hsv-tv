@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:hsvtv-5881254@fotmob
-DTSTAMP:20261212T205036Z
+DTSTAMP:20261213T200025Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
 SUMMARY:TV HSV: Sky\, WOW\, RTL+
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsvtv-5934580@fotmob
-DTSTAMP:20261212T205036Z
+DTSTAMP:20261213T200025Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:TV HSV Frauen: OneFootball\, DAZN\, Magenta Sport
@@ -38,6 +38,20 @@ DESCRIPTION:HSV Frauen: TSG 1899 Hoffenheim (W) vs Hamburger SV (W)\n\nSe
  7iquw#5934580
 URL:https://www.fotmob.com/matches/tsg-1899-hoffenheim-vs-hamburger-sv/ya
  47iquw#5934580
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881263@fotmob
+DTSTAMP:20261213T200025Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:TV HSV: WOW\, Sky
+DESCRIPTION:HSV: Elversberg vs Hamburger SV\n\nSender / Streams:\n- WOW -
+ > https://www.wowtv.de/sport\n- Sky Bundesliga 3 -> https://www.sky.de/sp
+ ort\n\nQuelle: FotMob TV-Programm (ohne Gewaehr)\nhttps://www.fotmob.com/
+ matches/elversberg-vs-hamburger-sv/2op48z#5881263
+URL:https://www.fotmob.com/matches/elversberg-vs-hamburger-sv/2op48z#5881
+ 263
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
