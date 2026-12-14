@@ -50,7 +50,7 @@ if (Test-Path $statePath) { (Get-Content $statePath -Raw -Encoding UTF8 | Conver
 
 # 1) exact broadcasters from the TV guide
 $html = (Invoke-WebRequest -UseBasicParsing -Uri "https://www.fotmob.com/de/tv-guide/de" -UserAgent $UA -TimeoutSec 60).Content
-$found = 0
+$found = 0; $guideAll = @{}
 foreach ($m in [regex]::Matches($html, '<script[^>]*application/ld\+json[^>]*>(.*?)</script>', 'Singleline')) {
   try { $data = $m.Groups[1].Value | ConvertFrom-Json } catch { continue }
   $stack = New-Object System.Collections.Stack; $stack.Push($data)
@@ -61,9 +61,10 @@ foreach ($m in [regex]::Matches($html, '<script[^>]*application/ld\+json[^>]*>(.
     if ($o.'@type' -eq 'SportsEvent' -and $o.homeTeam) {
       $ids = @($o.homeTeam.url, $o.awayTeam.url) | ForEach-Object { if ($_ -match '/teams/(\d+)/') { $Matches[1] } }
       $team = $ids | Where-Object { $teams.Contains($_) } | Select-Object -First 1
+      $tv = @([regex]::Matches(($o | ConvertTo-Json -Depth 20 -Compress), '"@type":"BroadcastService","name":"([^"]+)"') | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)
+      $id = if ($o.url -match '#(\d+)') { $Matches[1] } else { $o.url }
+      $guideAll[$id] = $tv
       if ($team) {
-        $tv = @([regex]::Matches(($o | ConvertTo-Json -Depth 20 -Compress), '"@type":"BroadcastService","name":"([^"]+)"') | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)
-        $id = if ($o.url -match '#(\d+)') { $Matches[1] } else { $o.url }
         $state[$id] = [pscustomobject]@{ team = $teams[$team]; name = $o.name; start = $o.startDate; url = $o.url; tv = $tv; seen = (Get-Date).ToUniversalTime().ToString("o") }
         $found++
       }
@@ -95,7 +96,7 @@ foreach ($tid in $teams.Keys) {
 }
 if ($matches2.Count -eq 0) { throw "No fixtures from FotMob team calendars - layout changed?" }
 # guide entries that are missing from the team calendars still count
-foreach ($k in $state.Keys) { if (-not $matches2.ContainsKey($k)) { $e = $state[$k]; $matches2[$k] = [pscustomobject]@{ id = $k; team = $e.team; name = $e.name; comp = ""; start = [DateTime]::Parse($e.start).ToUniversalTime(); url = $e.url } } }
+foreach ($k in $state.Keys) { if ($k -notlike 'wm-*' -and -not $matches2.ContainsKey($k)) { $e = $state[$k]; $matches2[$k] = [pscustomobject]@{ id = $k; team = $e.team; name = $e.name; comp = ""; start = [DateTime]::Parse($e.start).ToUniversalTime(); url = $e.url } } }
 
 # drop old state entries
 foreach ($k in @($state.Keys)) { if ([DateTime]::Parse($state[$k].start).ToUniversalTime() -lt $cut) { $state.Remove($k) } }
@@ -131,11 +132,76 @@ foreach ($mt in ($matches2.Values | Where-Object { $_.start -ge $cut } | Sort-Ob
   $L.Add("SUMMARY:" + (Esc $title)); $L.Add("DESCRIPTION:" + (Esc $desc)); $L.Add("URL:" + $mt.url); $L.Add("TRANSP:TRANSPARENT"); $L.Add("END:VEVENT")
 }
 $L.Add("END:VCALENDAR")
-# fold at 73 UTF-16 chars without splitting surrogate pairs
-$sb = New-Object System.Text.StringBuilder
-foreach ($line in $L) { $r = $line; $f = $true; while ($r.Length -gt 73) { $n = 73; if ([char]::IsHighSurrogate($r[$n-1])) { $n-- }; [void]$sb.Append($(if ($f) {''} else {' '}) + $r.Substring(0,$n) + "`r`n"); $r = $r.Substring($n); $f = $false }; [void]$sb.Append($(if ($f) {''} else {' '}) + $r + "`r`n") }
 $enc = New-Object System.Text.UTF8Encoding($false)
-[System.IO.File]::WriteAllText((Join-Path $OutDir "hsv-tv.ics"), $sb.ToString(), $enc)
+# fold at 73 UTF-16 chars without splitting surrogate pairs
+function Write-Ics($lines, [string]$file) {
+  $sb = New-Object System.Text.StringBuilder
+  foreach ($line in $lines) { $r = $line; $f = $true; while ($r.Length -gt 73) { $n = 73; if ([char]::IsHighSurrogate($r[$n-1])) { $n-- }; [void]$sb.Append($(if ($f) {''} else {' '}) + $r.Substring(0,$n) + "`r`n"); $r = $r.Substring($n); $f = $false }; [void]$sb.Append($(if ($f) {''} else {' '}) + $r + "`r`n") }
+  [System.IO.File]::WriteAllText((Join-Path $OutDir $file), $sb.ToString(), $enc)
+}
+Write-Ics $L "hsv-tv.ics"
+"guide: $found HSV matches; HSV calendar: $($L.Where({$_ -eq 'BEGIN:VEVENT'}).Count) matches ($nExact exact, $nExp expected)"
+
+# 3) Women's World Cup 2027 (Brazil): Germany's matches and all other matches, as two calendars
+$wmNames = @{
+  "Germany"="Deutschland"; "Brazil"="Brasilien"; "New Zealand"="Neuseeland"; "Colombia"="Kolumbien"; "Denmark"="D$([char]0xE4)nemark"; "England"="England"
+  "Morocco"="Marokko"; "North Korea"="Nordkorea"; "Austria/El Salvador"="$([char]0xD6)sterreich/El Salvador"; "Italy"="Italien"; "Venezuela/South Africa"="Venezuela/S$([char]0xFC)dafrika"
+  "Spain"="Spanien"; "Australia"="Australien"; "Malawi"="Malawi"; "Argentina"="Argentinien"; "Canada"="Kanada"; "China"="China"; "Haiti/Ghana"="Haiti/Ghana"
+  "France"="Frankreich"; "Iceland"="Island"; "Cameroon"="Kamerun"; "Jamaica"="Jamaika"; "South Korea"="S$([char]0xFC)dkorea"; "Norway"="Norwegen"; "Algeria"="Algerien"
+  "Ireland"="Irland"; "Japan"="Japan"; "Mexico"="Mexiko"; "Netherlands"="Niederlande"; "Philippines"="Philippinen"; "Sweden"="Schweden"; "USA"="USA"
+}
+function WmName([string]$n) {
+  $n = $n.Trim()
+  if ($wmNames.ContainsKey($n)) { return $wmNames[$n] }
+  if ($n -match '^([12])([A-H])$') { return $(if ($Matches[1] -eq '1') { "Erster" } else { "Zweiter" }) + " Gruppe " + $Matches[2] }
+  if ($n -match '^Winner (\d[A-H]/\d[A-H])$') { return "Sieger $($Matches[1])" }
+  if ($n -match '^Winner QF (\d)$') { return "Sieger VF $($Matches[1])" }
+  if ($n -match '^Winner SF (\d)$') { return "Sieger HF $($Matches[1])" }
+  if ($n -match '^Loser SF (\d)$') { return "Verlierer HF $($Matches[1])" }
+  # "A/B" playoff placeholders with names not in the list
+  if ($n -match '/') { return (($n -split '/') | ForEach-Object { WmName $_ }) -join '/' }
+  return $n
+}
+$rounds = @{ "Round 1"="Gruppenphase, 1. Spieltag"; "Round 2"="Gruppenphase, 2. Spieltag"; "Round 3"="Gruppenphase, 3. Spieltag"; "1/8"="Achtelfinale"; "1/4"="Viertelfinale"; "1/2"="Halbfinale"; "bronze"="Spiel um Platz 3"; "final"="Finale" }
+$resp = Invoke-WebRequest -UseBasicParsing -Uri "https://pub.fotmob.com/prod/pub/api/v2/calendar/league/76.ics" -UserAgent $UA -TimeoutSec 60
+$ics = [Text.Encoding]::UTF8.GetString($resp.RawContentStream.ToArray()) -replace "`r?`n[ `t]", ""
+$wmDe = New-Object System.Collections.Generic.List[string]; $wmRest = New-Object System.Collections.Generic.List[string]
+foreach ($hdr in "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//HSV TV//FotMob WM//DE","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-PUBLISHED-TTL:PT6H","REFRESH-INTERVAL;VALUE=DURATION:PT6H") { $wmDe.Add($hdr); $wmRest.Add($hdr) }
+$wmDe.Add("X-WR-CALNAME:Frauen-WM 2027 Deutschland"); $wmRest.Add("X-WR-CALNAME:Frauen-WM 2027 weitere Spiele")
+$nDe = 0; $nRest = 0
+foreach ($v in [regex]::Matches($ics, 'BEGIN:VEVENT[\s\S]*?END:VEVENT')) {
+  $t = $v.Value
+  if ($t -notmatch 'UID:(\d+)') { continue }; $id = $Matches[1]
+  if ($t -notmatch 'DTSTART:(\d{8}T\d{6})Z') { continue }
+  $s = [DateTime]::ParseExact($Matches[1], "yyyyMMddTHHmmss", [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::AssumeUniversal -bor [Globalization.DateTimeStyles]::AdjustToUniversal)
+  $sum = if ($t -match '(?m)^SUMMARY:(.*)$') { $Matches[1] } else { "" }
+  $sum = $sum -replace '\\,', ',' -replace '\s+\(\d+\s*-\s*\d+\)\s*$', ''
+  $sides = @($sum -split ' - ' | ForEach-Object { ($_ -replace '[^\p{L}\p{N}/ ]', '').Trim() })
+  if ($sides.Count -ne 2) { continue }
+  $round = if ($t -match '(?m)^DESCRIPTION:https?://\S+?\\n[^\\]*\\n(.*)$') { $Matches[1].Trim() } else { "" }
+  $roundDe = if ($rounds.ContainsKey($round)) { $rounds[$round] } else { $round }
+  $score = if ($t -match '(?m)^SUMMARY:.*\((\d+\s*-\s*\d+)\)\s*$') { " ($($Matches[1] -replace '\s',''))" } else { "" }
+  $isDe = $sides -contains "Germany"
+  $tv = if ($guideAll.ContainsKey($id) -and @($guideAll[$id]).Count) { @($guideAll[$id]) } else { @() }
+  if ($isDe -and $tv.Count) { $state["wm-$id"] = [pscustomobject]@{ team = "WM"; name = $sum; start = $s.ToString("o"); url = "https://www.fotmob.com/match/$id"; tv = $tv; seen = (Get-Date).ToUniversalTime().ToString("o") } }
+  if ($isDe -and -not $tv.Count -and $state["wm-$id"]) { $tv = @($state["wm-$id"].tv) }
+  $tvShort = if ($tv.Count) { Short $tv } else { "MagentaTV" }
+  $title = $(if ($isDe) { "$([char]0x26BD) " } else { "" }) + "WM: " + (WmName $sides[0]) + " - " + (WmName $sides[1]) + $score + " | " + $tvShort
+  $desc = "FIFA Frauen-WM 2027 in Brasilien`n$roundDe`n`n"
+  if ($tv.Count) { $desc += "Sender / Streams (laut TV-Programm):`n"; foreach ($x in $tv) { $u = Get-Link $x; $desc += "- $x" + $(if ($u) { " -> $u" } else { "" }) + "`n" } }
+  else { $desc += "Sender / Streams:`n- MagentaTV: alle 64 Spiele live, in allen MagentaTV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport`n- Free-TV (ARD/ZDF): bis zu 30 Spiele moeglich, noch nicht vergeben`n" }
+  $desc += "`nQuelle: FotMob (ohne Gewaehr)`nhttps://www.fotmob.com/match/$id"
+  $target = $wmRest; if ($isDe) { $target = $wmDe }   # plain assignment keeps the List (an if-expression would unroll it)
+  $target.Add("BEGIN:VEVENT"); $target.Add("UID:wm2027-$id@fotmob"); $target.Add("DTSTAMP:$now")
+  $target.Add("DTSTART:" + $s.ToString("yyyyMMddTHHmmssZ")); $target.Add("DTEND:" + $s.AddHours(2).ToString("yyyyMMddTHHmmssZ"))
+  $target.Add("SUMMARY:" + (Esc $title)); $target.Add("DESCRIPTION:" + (Esc $desc)); $target.Add("URL:https://www.fotmob.com/match/$id")
+  $target.Add("CATEGORIES:Frauen-WM 2027"); $target.Add("END:VEVENT")
+  if ($isDe) { $nDe++ } else { $nRest++ }
+}
+$wmDe.Add("END:VCALENDAR"); $wmRest.Add("END:VCALENDAR")
+if (($nDe + $nRest) -eq 0) { throw "No World Cup fixtures from FotMob - layout changed?" }
+Write-Ics $wmDe "wm2027-deutschland.ics"; Write-Ics $wmRest "wm2027-weitere.ics"
+"WM 2027: $nDe Deutschland, $nRest weitere"
+
 $json = [pscustomobject]@{}; foreach ($k in ($state.Keys | Sort-Object)) { $json | Add-Member -NotePropertyName $k -NotePropertyValue $state[$k] }
 [System.IO.File]::WriteAllText($statePath, ($json | ConvertTo-Json -Depth 5), $enc)
-"guide: $found HSV matches; calendar: $($L.Where({$_ -eq 'BEGIN:VEVENT'}).Count) matches ($nExact exact, $nExp expected)"
