@@ -7,51 +7,920 @@ X-WR-CALNAME:HSV TV
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
+UID:hsvtv-5934503@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260823T163000Z
+DTEND:20260823T183000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Freiburg (W) (Frauen-Bundeslig
+ a)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher g
+ enau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport 
+ -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://
+ www.fotmob.com/match/5934503
+URL:https://www.fotmob.com/match/5934503
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5750687@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260824T160000Z
+DTEND:20260824T180000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, evtl. ARD/ZDF
+DESCRIPTION:HSV: SC Verl - Hamburger SV (DFB Pokal)\n\nVoraussichtliche S
+ ender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n- Sk
+ y -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\n- evt
+ l. ARD/ZDF\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match
+ /5750687
+URL:https://www.fotmob.com/match/5750687
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934512@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260829T120000Z
+DTEND:20260829T140000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: VfB Stuttgart (W) - Hamburger SV (W) (Frauen-Bund
+ esliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vor
+ her genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaS
+ port -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhtt
+ ps://www.fotmob.com/match/5934512
+URL:https://www.fotmob.com/match/5934512
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881145@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260829T163000Z
+DTEND:20260829T183000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW
+DESCRIPTION:HSV: Borussia Dortmund - Hamburger SV (Bundesliga)\n\nVorauss
+ ichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetra
+ gen):\n- Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/s
+ port\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/58811
+ 45
+URL:https://www.fotmob.com/match/5881145
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934516@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260905T100000Z
+DTEND:20260905T120000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - RB Leipzig (W) (Frauen-Bundesl
+ iga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher
+  genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSpor
+ t -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps:
+ //www.fotmob.com/match/5934516
+URL:https://www.fotmob.com/match/5934516
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881155@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260906T133000Z
+DTEND:20260906T153000Z
+SUMMARY:TV HSV (vorauss.): DAZN
+DESCRIPTION:HSV: Hamburger SV - Mainz 05 (Bundesliga)\n\nVoraussichtliche
+  Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n- 
+ DAZN -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gewaehr)\nhttp
+ s://www.fotmob.com/match/5881155
+URL:https://www.fotmob.com/match/5881155
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934527@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260911T163000Z
+DTEND:20260911T183000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Werder Bremen (W) - Hamburger SV (W) (Frauen-Bund
+ esliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vor
+ her genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaS
+ port -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhtt
+ ps://www.fotmob.com/match/5934527
+URL:https://www.fotmob.com/match/5934527
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881168@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260913T133000Z
+DTEND:20260913T153000Z
+SUMMARY:TV HSV (vorauss.): DAZN
+DESCRIPTION:HSV: RB Leipzig - Hamburger SV (Bundesliga)\n\nVoraussichtlic
+ he Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n
+ - DAZN -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gewaehr)\nht
+ tps://www.fotmob.com/match/5881168
+URL:https://www.fotmob.com/match/5881168
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881174@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260919T133000Z
+DTEND:20260919T153000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Hamburger SV - 1. FC Köln (Bundesliga)\n\nVoraussichtlic
+ he Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n
+ - Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\n-
+  DAZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/5881174
+URL:https://www.fotmob.com/match/5881174
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934530@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260920T120000Z
+DTEND:20260920T140000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Nürnberg (W) (Frauen-Bundeslig
+ a)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher g
+ enau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport 
+ -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://
+ www.fotmob.com/match/5934530
+URL:https://www.fotmob.com/match/5934530
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-6040027@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20260926T130000Z
+DTEND:20260926T150000Z
+SUMMARY:TV HSV Frauen: Sender noch offen
+DESCRIPTION:HSV Frauen: Meppen (W) - Hamburger SV (W) (DFB Pokal Frauen)\
+ n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher gena
+ u eingetragen):\n- noch nicht bekannt\n\nQuelle: FotMob (ohne Gewaehr)\nh
+ ttps://www.fotmob.com/match/6040027
+URL:https://www.fotmob.com/match/6040027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934541@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261004T114500Z
+DTEND:20261004T134500Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: VfL Wolfsburg (W) - Hamburger SV (W) (Frauen-Bund
+ esliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vor
+ her genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaS
+ port -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhtt
+ ps://www.fotmob.com/match/5934541
+URL:https://www.fotmob.com/match/5934541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-6055121@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261004T133000Z
+DTEND:20261004T153000Z
+SUMMARY:TV HSV: Sender noch offen
+DESCRIPTION:HSV: Hamburger SV - FC København (Club Friendlies)\n\nVorauss
+ ichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetra
+ gen):\n- noch nicht bekannt\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www
+ .fotmob.com/match/6055121
+URL:https://www.fotmob.com/match/6055121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881183@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261010T133000Z
+DTEND:20261010T153000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Hoffenheim - Hamburger SV (Bundesliga)\n\nVoraussichtlic
+ he Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n
+ - Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\n-
+  DAZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/5881183
+URL:https://www.fotmob.com/match/5881183
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934545@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261017T100000Z
+DTEND:20261017T120000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: FC Köln (W) - Hamburger SV (W) (Frauen-Bundesliga
+ )\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher ge
+ nau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport -
+ > https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://w
+ ww.fotmob.com/match/5934545
+URL:https://www.fotmob.com/match/5934545
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881193@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261017T133000Z
+DTEND:20261017T153000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Hamburger SV - VfB Stuttgart (Bundesliga)\n\nVoraussicht
+ liche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen)
+ :\n- Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport
+ \n- DAZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohn
+ e Gewaehr)\nhttps://www.fotmob.com/match/5881193
+URL:https://www.fotmob.com/match/5881193
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881203@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261024T133000Z
+DTEND:20261024T153000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Paderborn - Hamburger SV (Bundesliga)\n\nVoraussichtlich
+ e Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n-
+  Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\n- 
+ DAZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Ge
+ waehr)\nhttps://www.fotmob.com/match/5881203
+URL:https://www.fotmob.com/match/5881203
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934550@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261025T160000Z
+DTEND:20261025T180000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Union Berlin (W) (Frauen-Bunde
+ sliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorh
+ er genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSp
+ ort -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttp
+ s://www.fotmob.com/match/5934550
+URL:https://www.fotmob.com/match/5934550
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-6162745@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261027T170000Z
+DTEND:20261027T190000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, evtl. ARD/ZDF
+DESCRIPTION:HSV: Hamburger SV - Eintracht Frankfurt (DFB Pokal)\n\nVoraus
+ sichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetr
+ agen):\n- Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/
+ sport\n- evtl. ARD/ZDF\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotm
+ ob.com/match/6162745
+URL:https://www.fotmob.com/match/6162745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-6347491@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261031T120000Z
+DTEND:20261031T140000Z
+SUMMARY:TV HSV Frauen: Sender noch offen
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Union Berlin (W) (DFB Pokal Fr
+ auen)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorhe
+ r genau eingetragen):\n- noch nicht bekannt\n\nQuelle: FotMob (ohne Gewae
+ hr)\nhttps://www.fotmob.com/match/6347491
+URL:https://www.fotmob.com/match/6347491
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881210@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261101T163000Z
+DTEND:20261101T183000Z
+SUMMARY:TV HSV (vorauss.): DAZN
+DESCRIPTION:HSV: Eintracht Frankfurt - Hamburger SV (Bundesliga)\n\nVorau
+ ssichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau einget
+ ragen):\n- DAZN -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gew
+ aehr)\nhttps://www.fotmob.com/match/5881210
+URL:https://www.fotmob.com/match/5881210
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881218@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261106T193000Z
+DTEND:20261106T213000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW
+DESCRIPTION:HSV: Hamburger SV - Borussia Mönchengladbach (Bundesliga)\n\n
+ Voraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau e
+ ingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -> https://www.wow
+ tv.de/sport\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/matc
+ h/5881218
+URL:https://www.fotmob.com/match/5881218
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934556@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261107T130000Z
+DTEND:20261107T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Bayer Leverkusen (W) - Hamburger SV (W) (Frauen-B
+ undesliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage 
+ vorher genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- Magen
+ taSport -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\n
+ https://www.fotmob.com/match/5934556
+URL:https://www.fotmob.com/match/5934556
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934564@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261113T173000Z
+DTEND:20261113T193000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Mainz 05 (W) (Frauen-Bundeslig
+ a)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher g
+ enau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport 
+ -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://
+ www.fotmob.com/match/5934564
+URL:https://www.fotmob.com/match/5934564
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-6615923@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261115T140000Z
+DTEND:20261115T160000Z
+SUMMARY:TV HSV: Sender noch offen
+DESCRIPTION:HSV: Hamburger SV - Hajduk Split (Club Friendlies)\n\nVorauss
+ ichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetra
+ gen):\n- noch nicht bekannt\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www
+ .fotmob.com/match/6615923
+URL:https://www.fotmob.com/match/6615923
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934571@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261121T110000Z
+DTEND:20261121T130000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Eintracht Frankfurt (W) - Hamburger SV (W) (Fraue
+ n-Bundesliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- Ma
+ gentaSport -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr
+ )\nhttps://www.fotmob.com/match/5934571
+URL:https://www.fotmob.com/match/5934571
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881232@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261122T163000Z
+DTEND:20261122T183000Z
+SUMMARY:TV HSV (vorauss.): DAZN
+DESCRIPTION:HSV: Werder Bremen - Hamburger SV (Bundesliga)\n\nVoraussicht
+ liche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen)
+ :\n- DAZN -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gewaehr)\
+ nhttps://www.fotmob.com/match/5881232
+URL:https://www.fotmob.com/match/5881232
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881236@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261128T143000Z
+DTEND:20261128T163000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Hamburger SV - Bayern München (Bundesliga)\n\nVoraussich
+ tliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen
+ ):\n- Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/spor
+ t\n- DAZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (oh
+ ne Gewaehr)\nhttps://www.fotmob.com/match/5881236
+URL:https://www.fotmob.com/match/5881236
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881250@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Union Berlin - Hamburger SV (Bundesliga)\n\nVoraussichtl
+ iche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):
+ \n- Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\
+ n- DAZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne
+  Gewaehr)\nhttps://www.fotmob.com/match/5881250
+URL:https://www.fotmob.com/match/5881250
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hsvtv-5881254@fotmob
-DTSTAMP:20261213T200025Z
+DTSTAMP:20261214T072327Z
 DTSTART:20261211T193000Z
 DTEND:20261211T213000Z
 SUMMARY:TV HSV: Sky\, WOW\, RTL+
-DESCRIPTION:HSV: Hamburger SV vs Schalke 04\n\nSender / Streams:\n- Sky B
- undesliga -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/spor
- t\n- RTL+ -> https://plus.rtl.de\n- Sky Showcase -> https://www.sky.de/sp
- ort\n- Sky Top Event -> https://www.sky.de/sport\n- Sky Bundesliga UHD ->
-  https://www.sky.de/sport\n- Sky Bundesliga 1 -> https://www.sky.de/sport
- \n- RTL -> https://plus.rtl.de\n- Sky Sport News -> https://www.sky.de/sp
- ort\n\nQuelle: FotMob TV-Programm (ohne Gewaehr)\nhttps://www.fotmob.com/
- matches/hamburger-sv-vs-schalke-04/3au4cg#5881254
-URL:https://www.fotmob.com/matches/hamburger-sv-vs-schalke-04/3au4cg#5881
- 254
+DESCRIPTION:HSV: Hamburger SV - Schalke 04 (Bundesliga)\n\nSender / Strea
+ ms (laut TV-Programm):\n- Sky Bundesliga -> https://www.sky.de/sport\n- W
+ OW -> https://www.wowtv.de/sport\n- RTL+ -> https://plus.rtl.de\n- Sky Sh
+ owcase -> https://www.sky.de/sport\n- Sky Top Event -> https://www.sky.de
+ /sport\n- Sky Bundesliga UHD -> https://www.sky.de/sport\n- Sky Bundeslig
+ a 1 -> https://www.sky.de/sport\n- RTL -> https://plus.rtl.de\n- Sky Spor
+ t News -> https://www.sky.de/sport\n\nQuelle: FotMob (ohne Gewaehr)\nhttp
+ s://www.fotmob.com/match/5881254
+URL:https://www.fotmob.com/match/5881254
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsvtv-5934580@fotmob
-DTSTAMP:20261213T200025Z
+DTSTAMP:20261214T072327Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
-SUMMARY:TV HSV Frauen: OneFootball\, DAZN\, Magenta Sport
-DESCRIPTION:HSV Frauen: TSG 1899 Hoffenheim (W) vs Hamburger SV (W)\n\nSe
- nder / Streams:\n- OneFootball Deutschland -> https://onefootball.com/de/
- home\n- DAZN Deutschland -> https://www.dazn.com/de-DE\n- Magenta Sport -
- > https://www.magentasport.de\n\nQuelle: FotMob TV-Programm (ohne Gewaehr
- )\nhttps://www.fotmob.com/matches/tsg-1899-hoffenheim-vs-hamburger-sv/ya4
- 7iquw#5934580
-URL:https://www.fotmob.com/matches/tsg-1899-hoffenheim-vs-hamburger-sv/ya
- 47iquw#5934580
+SUMMARY:TV HSV Frauen: OneFootball\, DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: TSG 1899 Hoffenheim (W) - Hamburger SV (W) (Fraue
+ n-Bundesliga)\n\nSender / Streams (laut TV-Programm):\n- OneFootball Deut
+ schland -> https://onefootball.com/de/home\n- DAZN Deutschland -> https:/
+ /www.dazn.com/de-DE\n- Magenta Sport -> https://www.magentasport.de\n\nQu
+ elle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5934580
+URL:https://www.fotmob.com/match/5934580
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hsvtv-5881263@fotmob
-DTSTAMP:20261213T200025Z
+DTSTAMP:20261214T072327Z
 DTSTART:20261219T143000Z
 DTEND:20261219T163000Z
 SUMMARY:TV HSV: WOW\, Sky
-DESCRIPTION:HSV: Elversberg vs Hamburger SV\n\nSender / Streams:\n- WOW -
- > https://www.wowtv.de/sport\n- Sky Bundesliga 3 -> https://www.sky.de/sp
- ort\n\nQuelle: FotMob TV-Programm (ohne Gewaehr)\nhttps://www.fotmob.com/
- matches/elversberg-vs-hamburger-sv/2op48z#5881263
-URL:https://www.fotmob.com/matches/elversberg-vs-hamburger-sv/2op48z#5881
- 263
+DESCRIPTION:HSV: Elversberg - Hamburger SV (Bundesliga)\n\nSender / Strea
+ ms (laut TV-Programm):\n- WOW -> https://www.wowtv.de/sport\n- Sky Bundes
+ liga 3 -> https://www.sky.de/sport\n\nQuelle: FotMob (ohne Gewaehr)\nhttp
+ s://www.fotmob.com/match/5881263
+URL:https://www.fotmob.com/match/5881263
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934586@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:TV HSV Frauen: DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Bayern München (W) (Frauen-Bun
+ desliga)\n\nSender / Streams (laut TV-Programm):\n- DAZN Deutschland -> h
+ ttps://www.dazn.com/de-DE\n- Magenta Sport -> https://www.magentasport.de
+ \n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5934586
+URL:https://www.fotmob.com/match/5934586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881273@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270110T163000Z
+DTEND:20270110T183000Z
+SUMMARY:TV HSV (vorauss.): DAZN
+DESCRIPTION:HSV: Hamburger SV - Bayer Leverkusen (Bundesliga)\n\nVoraussi
+ chtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetrag
+ en):\n- DAZN -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gewaeh
+ r)\nhttps://www.fotmob.com/match/5881273
+URL:https://www.fotmob.com/match/5881273
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881282@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270113T193000Z
+DTEND:20270113T213000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN
+DESCRIPTION:HSV: Freiburg - Hamburger SV (Bundesliga)\n\nVoraussichtliche
+  Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n- 
+ Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\n- D
+ AZN -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gewaehr)\nhttps
+ ://www.fotmob.com/match/5881282
+URL:https://www.fotmob.com/match/5881282
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881291@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270116T143000Z
+DTEND:20270116T163000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Hamburger SV - Augsburg (Bundesliga)\n\nVoraussichtliche
+  Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n- 
+ Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\n- D
+ AZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gew
+ aehr)\nhttps://www.fotmob.com/match/5881291
+URL:https://www.fotmob.com/match/5881291
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934593@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270117T130000Z
+DTEND:20270117T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Freiburg (W) - Hamburger SV (W) (Frauen-Bundeslig
+ a)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher g
+ enau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport 
+ -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://
+ www.fotmob.com/match/5934593
+URL:https://www.fotmob.com/match/5934593
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881299@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW
+DESCRIPTION:HSV: Hamburger SV - Borussia Dortmund (Bundesliga)\n\nVorauss
+ ichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetra
+ gen):\n- Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/s
+ port\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/58812
+ 99
+URL:https://www.fotmob.com/match/5881299
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934599@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270124T150000Z
+DTEND:20270124T170000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - VfB Stuttgart (W) (Frauen-Bund
+ esliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vor
+ her genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaS
+ port -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhtt
+ ps://www.fotmob.com/match/5934599
+URL:https://www.fotmob.com/match/5934599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881311@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Mainz 05 - Hamburger SV (Bundesliga)\nAnstoss noch nicht
+  angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage
+  vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -> 
+ https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQuell
+ e: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881311
+URL:https://www.fotmob.com/match/5881311
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934609@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270131T130000Z
+DTEND:20270131T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: RB Leipzig (W) - Hamburger SV (W) (Frauen-Bundesl
+ iga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher
+  genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSpor
+ t -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps:
+ //www.fotmob.com/match/5934609
+URL:https://www.fotmob.com/match/5934609
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881318@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - RB Leipzig (Bundesliga)\nAnstoss noch nic
+ ht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -
+ > https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQue
+ lle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881318
+URL:https://www.fotmob.com/match/5881318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934614@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270207T130000Z
+DTEND:20270207T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Werder Bremen (W) (Frauen-Bund
+ esliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vor
+ her genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaS
+ port -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhtt
+ ps://www.fotmob.com/match/5934614
+URL:https://www.fotmob.com/match/5934614
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881326@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: 1. FC Köln - Hamburger SV (Bundesliga)\nAnstoss noch nic
+ ht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -
+ > https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQue
+ lle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881326
+URL:https://www.fotmob.com/match/5881326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934619@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270214T130000Z
+DTEND:20270214T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Nürnberg (W) - Hamburger SV (W) (Frauen-Bundeslig
+ a)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher g
+ enau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport 
+ -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://
+ www.fotmob.com/match/5934619
+URL:https://www.fotmob.com/match/5934619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881337@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - Hoffenheim (Bundesliga)\nAnstoss noch nic
+ ht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -
+ > https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQue
+ lle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881337
+URL:https://www.fotmob.com/match/5881337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934628@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270221T130000Z
+DTEND:20270221T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - VfL Wolfsburg (W) (Frauen-Bund
+ esliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vor
+ her genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaS
+ port -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhtt
+ ps://www.fotmob.com/match/5934628
+URL:https://www.fotmob.com/match/5934628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881349@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: VfB Stuttgart - Hamburger SV (Bundesliga)\nAnstoss noch 
+ nicht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7
+  Tage vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WO
+ W -> https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\n
+ Quelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881349
+URL:https://www.fotmob.com/match/5881349
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881355@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - Paderborn (Bundesliga)\nAnstoss noch nich
+ t angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tag
+ e vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW ->
+  https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQuel
+ le: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881355
+URL:https://www.fotmob.com/match/5881355
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881362@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - Eintracht Frankfurt (Bundesliga)\nAnstoss
+  noch nicht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird
+  ca. 7 Tage vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport
+ \n- WOW -> https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-
+ DE\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881362
+URL:https://www.fotmob.com/match/5881362
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881371@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Borussia Mönchengladbach - Hamburger SV (Bundesliga)\nAn
+ stoss noch nicht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\,
+  wird ca. 7 Tage vorher genau eingetragen):\n- Sky -> https://www.sky.de/
+ sport\n- WOW -> https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.co
+ m/de-DE\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/58
+ 81371
+URL:https://www.fotmob.com/match/5881371
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934635@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270314T130000Z
+DTEND:20270314T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - FC Köln (W) (Frauen-Bundesliga
+ )\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher ge
+ nau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport -
+ > https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://w
+ ww.fotmob.com/match/5934635
+URL:https://www.fotmob.com/match/5934635
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881380@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - Werder Bremen (Bundesliga)\nAnstoss noch 
+ nicht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7
+  Tage vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WO
+ W -> https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\n
+ Quelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881380
+URL:https://www.fotmob.com/match/5881380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934646@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270321T130000Z
+DTEND:20270321T150000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Union Berlin (W) - Hamburger SV (W) (Frauen-Bunde
+ sliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorh
+ er genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSp
+ ort -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttp
+ s://www.fotmob.com/match/5934646
+URL:https://www.fotmob.com/match/5934646
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934648@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270328T120000Z
+DTEND:20270328T140000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Bayer Leverkusen (W) (Frauen-B
+ undesliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage 
+ vorher genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- Magen
+ taSport -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\n
+ https://www.fotmob.com/match/5934648
+URL:https://www.fotmob.com/match/5934648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881388@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Bayern München - Hamburger SV (Bundesliga)\nAnstoss noch
+  nicht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 
+ 7 Tage vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- W
+ OW -> https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\
+ nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881388
+URL:https://www.fotmob.com/match/5881388
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881398@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - Union Berlin (Bundesliga)\nAnstoss noch n
+ icht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 
+ Tage vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW
+  -> https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQ
+ uelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881398
+URL:https://www.fotmob.com/match/5881398
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934659@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270411T120000Z
+DTEND:20270411T140000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Mainz 05 (W) - Hamburger SV (W) (Frauen-Bundeslig
+ a)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vorher g
+ enau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- MagentaSport 
+ -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nhttps://
+ www.fotmob.com/match/5934659
+URL:https://www.fotmob.com/match/5934659
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881411@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Schalke 04 - Hamburger SV (Bundesliga)\nAnstoss noch nic
+ ht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -
+ > https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQue
+ lle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881411
+URL:https://www.fotmob.com/match/5881411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881417@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - Elversberg (Bundesliga)\nAnstoss noch nic
+ ht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -
+ > https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQue
+ lle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881417
+URL:https://www.fotmob.com/match/5881417
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934663@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270502T120000Z
+DTEND:20270502T140000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - Eintracht Frankfurt (W) (Fraue
+ n-Bundesliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- Ma
+ gentaSport -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr
+ )\nhttps://www.fotmob.com/match/5934663
+URL:https://www.fotmob.com/match/5934663
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881423@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Bayer Leverkusen - Hamburger SV (Bundesliga)\nAnstoss no
+ ch nicht angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca
+ . 7 Tage vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n-
+  WOW -> https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\
+ n\nQuelle: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881423
+URL:https://www.fotmob.com/match/5881423
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934670@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270509T120000Z
+DTEND:20270509T140000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Hamburger SV (W) - TSG 1899 Hoffenheim (W) (Fraue
+ n-Bundesliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Ta
+ ge vorher genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- Ma
+ gentaSport -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr
+ )\nhttps://www.fotmob.com/match/5934670
+URL:https://www.fotmob.com/match/5934670
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881435@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:TV HSV (Anstoss offen): Sky\, WOW oder DAZN
+DESCRIPTION:HSV: Hamburger SV - Freiburg (Bundesliga)\nAnstoss noch nicht
+  angesetzt.\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage
+  vorher genau eingetragen):\n- Sky -> https://www.sky.de/sport\n- WOW -> 
+ https://www.wowtv.de/sport\n- DAZN -> https://www.dazn.com/de-DE\n\nQuell
+ e: FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/5881435
+URL:https://www.fotmob.com/match/5881435
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5881440@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270522T133000Z
+DTEND:20270522T153000Z
+SUMMARY:TV HSV (vorauss.): Sky\, WOW\, DAZN (Konferenz)
+DESCRIPTION:HSV: Augsburg - Hamburger SV (Bundesliga)\n\nVoraussichtliche
+  Sender (nach TV-Rechten\, wird ca. 7 Tage vorher genau eingetragen):\n- 
+ Sky -> https://www.sky.de/sport\n- WOW -> https://www.wowtv.de/sport\n- D
+ AZN (Konferenz) -> https://www.dazn.com/de-DE\n\nQuelle: FotMob (ohne Gew
+ aehr)\nhttps://www.fotmob.com/match/5881440
+URL:https://www.fotmob.com/match/5881440
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hsvtv-5934676@fotmob
+DTSTAMP:20261214T072327Z
+DTSTART:20270523T120000Z
+DTEND:20270523T140000Z
+SUMMARY:TV HSV Frauen (vorauss.): DAZN\, MagentaSport
+DESCRIPTION:HSV Frauen: Bayern München (W) - Hamburger SV (W) (Frauen-Bun
+ desliga)\n\nVoraussichtliche Sender (nach TV-Rechten\, wird ca. 7 Tage vo
+ rher genau eingetragen):\n- DAZN -> https://www.dazn.com/de-DE\n- Magenta
+ Sport -> https://www.magentasport.de\n\nQuelle: FotMob (ohne Gewaehr)\nht
+ tps://www.fotmob.com/match/5934676
+URL:https://www.fotmob.com/match/5934676
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
