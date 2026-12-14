@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSV TV//FotMob WM//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-WR-CALNAME:Frauen-WM 2027 Deutschland
+BEGIN:VEVENT
+UID:wm2027-6882097@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270627T153000Z
+DTEND:20270627T173000Z
+SUMMARY:⚽ WM: Deutschland - Haiti/Ghana | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882097
+URL:https://www.fotmob.com/match/6882097
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882099@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270702T190000Z
+DTEND:20270702T210000Z
+SUMMARY:⚽ WM: Deutschland - Südkorea | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882099
+URL:https://www.fotmob.com/match/6882099
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882101@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:⚽ WM: Norwegen - Deutschland | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882101
+URL:https://www.fotmob.com/match/6882101
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+END:VCALENDAR

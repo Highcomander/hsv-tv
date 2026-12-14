@@ -1,0 +1,863 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSV TV//FotMob WM//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-WR-CALNAME:Frauen-WM 2027 weitere Spiele
+BEGIN:VEVENT
+UID:wm2027-6882017@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:WM: Brasilien - Neuseeland | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882017
+URL:https://www.fotmob.com/match/6882017
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882024@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270625T160000Z
+DTEND:20270625T180000Z
+SUMMARY:WM: Kolumbien - Dänemark | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882024
+URL:https://www.fotmob.com/match/6882024
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882023@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270625T190000Z
+DTEND:20270625T210000Z
+SUMMARY:WM: England - Marokko | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882023
+URL:https://www.fotmob.com/match/6882023
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882018@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270625T230000Z
+DTEND:20270626T010000Z
+SUMMARY:WM: Nordkorea - Österreich/El Salvador | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882018
+URL:https://www.fotmob.com/match/6882018
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882092@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270626T153000Z
+DTEND:20270626T173000Z
+SUMMARY:WM: Italien - Venezuela/Südafrika | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882092
+URL:https://www.fotmob.com/match/6882092
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882085@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270626T180000Z
+DTEND:20270626T200000Z
+SUMMARY:WM: Spanien - Australien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882085
+URL:https://www.fotmob.com/match/6882085
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882086@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270626T210000Z
+DTEND:20270626T230000Z
+SUMMARY:WM: Malawi - Argentinien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882086
+URL:https://www.fotmob.com/match/6882086
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882091@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270627T000000Z
+DTEND:20270627T020000Z
+SUMMARY:WM: Kanada - China | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882091
+URL:https://www.fotmob.com/match/6882091
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882103@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270627T183000Z
+DTEND:20270627T203000Z
+SUMMARY:WM: Frankreich - Island | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882103
+URL:https://www.fotmob.com/match/6882103
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882104@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270627T210000Z
+DTEND:20270627T230000Z
+SUMMARY:WM: Kamerun - Jamaika | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882104
+URL:https://www.fotmob.com/match/6882104
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882098@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270628T000000Z
+DTEND:20270628T020000Z
+SUMMARY:WM: Südkorea - Norwegen | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882098
+URL:https://www.fotmob.com/match/6882098
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882111@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270628T180000Z
+DTEND:20270628T200000Z
+SUMMARY:WM: Niederlande - Algerien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882111
+URL:https://www.fotmob.com/match/6882111
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882110@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270628T210000Z
+DTEND:20270628T230000Z
+SUMMARY:WM: Japan - Mexiko | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882110
+URL:https://www.fotmob.com/match/6882110
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882116@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270629T000000Z
+DTEND:20270629T020000Z
+SUMMARY:WM: USA - Philippinen | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882116
+URL:https://www.fotmob.com/match/6882116
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882117@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270629T190000Z
+DTEND:20270629T210000Z
+SUMMARY:WM: Irland - Schweden | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 1. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882117
+URL:https://www.fotmob.com/match/6882117
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882020@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270629T160000Z
+DTEND:20270629T180000Z
+SUMMARY:WM: Österreich/El Salvador - Neuseeland | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882020
+URL:https://www.fotmob.com/match/6882020
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882019@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:WM: Brasilien - Nordkorea | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882019
+URL:https://www.fotmob.com/match/6882019
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882026@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270630T180000Z
+DTEND:20270630T200000Z
+SUMMARY:WM: Dänemark - Marokko | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882026
+URL:https://www.fotmob.com/match/6882026
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882025@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270630T210000Z
+DTEND:20270630T230000Z
+SUMMARY:WM: England - Kolumbien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882025
+URL:https://www.fotmob.com/match/6882025
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882088@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270701T000000Z
+DTEND:20270701T020000Z
+SUMMARY:WM: Argentinien - Australien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882088
+URL:https://www.fotmob.com/match/6882088
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882087@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270701T170000Z
+DTEND:20270701T190000Z
+SUMMARY:WM: Spanien - Malawi | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882087
+URL:https://www.fotmob.com/match/6882087
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882093@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270701T200000Z
+DTEND:20270701T220000Z
+SUMMARY:WM: Kanada - Italien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882093
+URL:https://www.fotmob.com/match/6882093
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882094@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270701T230000Z
+DTEND:20270702T010000Z
+SUMMARY:WM: Venezuela/Südafrika - China | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882094
+URL:https://www.fotmob.com/match/6882094
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882106@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270702T160000Z
+DTEND:20270702T180000Z
+SUMMARY:WM: Jamaika - Island | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882106
+URL:https://www.fotmob.com/match/6882106
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882100@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270702T220000Z
+DTEND:20270703T000000Z
+SUMMARY:WM: Norwegen - Haiti/Ghana | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882100
+URL:https://www.fotmob.com/match/6882100
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882113@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270703T160000Z
+DTEND:20270703T180000Z
+SUMMARY:WM: Algerien - Mexiko | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882113
+URL:https://www.fotmob.com/match/6882113
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882105@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270703T190000Z
+DTEND:20270703T210000Z
+SUMMARY:WM: Frankreich - Kamerun | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882105
+URL:https://www.fotmob.com/match/6882105
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882112@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270703T230000Z
+DTEND:20270704T010000Z
+SUMMARY:WM: Japan - Niederlande | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882112
+URL:https://www.fotmob.com/match/6882112
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882119@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270704T160000Z
+DTEND:20270704T180000Z
+SUMMARY:WM: Schweden - Philippinen | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882119
+URL:https://www.fotmob.com/match/6882119
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882118@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270704T190000Z
+DTEND:20270704T210000Z
+SUMMARY:WM: USA - Irland | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 2. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882118
+URL:https://www.fotmob.com/match/6882118
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882021@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:WM: Österreich/El Salvador - Brasilien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882021
+URL:https://www.fotmob.com/match/6882021
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882022@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:WM: Neuseeland - Nordkorea | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882022
+URL:https://www.fotmob.com/match/6882022
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882027@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:WM: Dänemark - England | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882027
+URL:https://www.fotmob.com/match/6882027
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882028@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:WM: Marokko - Kolumbien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882028
+URL:https://www.fotmob.com/match/6882028
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882089@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:WM: Argentinien - Spanien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882089
+URL:https://www.fotmob.com/match/6882089
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882090@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:WM: Australien - Malawi | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882090
+URL:https://www.fotmob.com/match/6882090
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882096@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:WM: China - Italien | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882096
+URL:https://www.fotmob.com/match/6882096
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882095@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:WM: Venezuela/Südafrika - Kanada | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882095
+URL:https://www.fotmob.com/match/6882095
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882102@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:WM: Haiti/Ghana - Südkorea | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882102
+URL:https://www.fotmob.com/match/6882102
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882108@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:WM: Island - Kamerun | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882108
+URL:https://www.fotmob.com/match/6882108
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882107@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:WM: Jamaika - Frankreich | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882107
+URL:https://www.fotmob.com/match/6882107
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882114@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:WM: Algerien - Japan | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882114
+URL:https://www.fotmob.com/match/6882114
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882115@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:WM: Mexiko - Niederlande | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882115
+URL:https://www.fotmob.com/match/6882115
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882121@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:WM: Philippinen - Irland | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882121
+URL:https://www.fotmob.com/match/6882121
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6882120@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:WM: Schweden - USA | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nGruppenphase\, 3. Spieltag\
+ n\nSender / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen Magenta
+ TV-Tarifen enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-
+ TV (ARD/ZDF): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: 
+ FotMob (ohne Gewaehr)\nhttps://www.fotmob.com/match/6882120
+URL:https://www.fotmob.com/match/6882120
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887270@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270710T190000Z
+DTEND:20270710T210000Z
+SUMMARY:WM: Erster Gruppe C - Zweiter Gruppe D | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887270
+URL:https://www.fotmob.com/match/6887270
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887264@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270710T230000Z
+DTEND:20270711T010000Z
+SUMMARY:WM: Erster Gruppe A - Zweiter Gruppe B | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887264
+URL:https://www.fotmob.com/match/6887264
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887276@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270711T160000Z
+DTEND:20270711T180000Z
+SUMMARY:WM: Erster Gruppe B - Zweiter Gruppe A | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887276
+URL:https://www.fotmob.com/match/6887276
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887281@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270711T200000Z
+DTEND:20270711T220000Z
+SUMMARY:WM: Erster Gruppe D - Zweiter Gruppe C | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887281
+URL:https://www.fotmob.com/match/6887281
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887285@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270712T190000Z
+DTEND:20270712T210000Z
+SUMMARY:WM: Erster Gruppe E - Zweiter Gruppe F | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887285
+URL:https://www.fotmob.com/match/6887285
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887291@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270712T230000Z
+DTEND:20270713T010000Z
+SUMMARY:WM: Erster Gruppe G - Zweiter Gruppe H | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887291
+URL:https://www.fotmob.com/match/6887291
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887296@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270713T170000Z
+DTEND:20270713T190000Z
+SUMMARY:WM: Erster Gruppe F - Zweiter Gruppe E | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887296
+URL:https://www.fotmob.com/match/6887296
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6887301@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270713T210000Z
+DTEND:20270713T230000Z
+SUMMARY:WM: Erster Gruppe H - Zweiter Gruppe G | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nAchtelfinale\n\nSender / St
+ reams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen ent
+ halten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): 
+ bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne G
+ ewaehr)\nhttps://www.fotmob.com/match/6887301
+URL:https://www.fotmob.com/match/6887301
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888956@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270716T190000Z
+DTEND:20270716T210000Z
+SUMMARY:WM: Sieger 1E/2F - Sieger 1G/2H | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nViertelfinale\n\nSender / S
+ treams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen en
+ thalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF):
+  bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne 
+ Gewaehr)\nhttps://www.fotmob.com/match/6888956
+URL:https://www.fotmob.com/match/6888956
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888955@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270716T230000Z
+DTEND:20270717T010000Z
+SUMMARY:WM: Sieger 1A/2B - Sieger 1C/2D | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nViertelfinale\n\nSender / S
+ treams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen en
+ thalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF):
+  bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne 
+ Gewaehr)\nhttps://www.fotmob.com/match/6888955
+URL:https://www.fotmob.com/match/6888955
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888958@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270717T160000Z
+DTEND:20270717T180000Z
+SUMMARY:WM: Sieger 1F/2E - Sieger 1H/2G | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nViertelfinale\n\nSender / S
+ treams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen en
+ thalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF):
+  bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne 
+ Gewaehr)\nhttps://www.fotmob.com/match/6888958
+URL:https://www.fotmob.com/match/6888958
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888957@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270717T200000Z
+DTEND:20270717T220000Z
+SUMMARY:WM: Sieger 1B/2A - Sieger 1D/2C | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nViertelfinale\n\nSender / S
+ treams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen en
+ thalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF):
+  bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne 
+ Gewaehr)\nhttps://www.fotmob.com/match/6888957
+URL:https://www.fotmob.com/match/6888957
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888959@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270720T190000Z
+DTEND:20270720T210000Z
+SUMMARY:WM: Sieger VF 1 - Sieger VF 2 | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nHalbfinale\n\nSender / Stre
+ ams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen entha
+ lten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): bi
+ s zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne Gew
+ aehr)\nhttps://www.fotmob.com/match/6888959
+URL:https://www.fotmob.com/match/6888959
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888960@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270721T190000Z
+DTEND:20270721T210000Z
+SUMMARY:WM: Sieger VF 3 - Sieger VF 4 | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nHalbfinale\n\nSender / Stre
+ ams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen entha
+ lten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): bi
+ s zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne Gew
+ aehr)\nhttps://www.fotmob.com/match/6888960
+URL:https://www.fotmob.com/match/6888960
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888961@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270724T190000Z
+DTEND:20270724T210000Z
+SUMMARY:WM: Verlierer HF 1 - Verlierer HF 2 | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nSpiel um Platz 3\n\nSender 
+ / Streams:\n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen
+  enthalten (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZD
+ F): bis zu 30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (oh
+ ne Gewaehr)\nhttps://www.fotmob.com/match/6888961
+URL:https://www.fotmob.com/match/6888961
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wm2027-6888962@fotmob
+DTSTAMP:20261214T073443Z
+DTSTART:20270725T190000Z
+DTEND:20270725T210000Z
+SUMMARY:WM: Sieger HF 1 - Sieger HF 2 | MagentaTV
+DESCRIPTION:FIFA Frauen-WM 2027 in Brasilien\nFinale\n\nSender / Streams:
+ \n- MagentaTV: alle 64 Spiele live\, in allen MagentaTV-Tarifen enthalten
+  (auch Flex) -> https://www.magenta.tv/sport\n- Free-TV (ARD/ZDF): bis zu
+  30 Spiele moeglich\, noch nicht vergeben\n\nQuelle: FotMob (ohne Gewaehr
+ )\nhttps://www.fotmob.com/match/6888962
+URL:https://www.fotmob.com/match/6888962
+CATEGORIES:Frauen-WM 2027
+END:VEVENT
+END:VCALENDAR
