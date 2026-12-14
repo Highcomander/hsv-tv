@@ -23,10 +23,10 @@
     "start": "2026-12-19T14:30:00Z",
     "url": "https://www.fotmob.com/matches/elversberg-vs-hamburger-sv/2op48z#5881263",
     "tv": [
-      "WOW",
-      "Sky Bundesliga 3"
+      "Sky Bundesliga 3",
+      "WOW"
     ],
-    "seen": "2026-12-14T07:34:42.7471303Z"
+    "seen": "2026-12-14T22:51:39.8317150Z"
   },
   "5934580": {
     "team": "HSV Frauen",
@@ -47,8 +47,9 @@
     "url": "https://www.fotmob.com/matches/bayern-munchen-vs-hamburger-sv/y1n0no15#5934586",
     "tv": [
       "DAZN Deutschland",
-      "Magenta Sport"
+      "Magenta Sport",
+      "OneFootball Deutschland"
     ],
-    "seen": "2026-12-14T07:34:42.6408241Z"
+    "seen": "2026-12-14T22:51:39.7386425Z"
   }
 }
