@@ -1,25 +1,55 @@
 param([string]$OutDir = (Join-Path $PSScriptRoot "docs"))
-# Builds "HSV TV" calendar: which German broadcasters show HSV men's and women's matches.
-# Source: FotMob TV guide (schema.org JSON-LD in the page), about 7 days ahead.
-# Known matches are kept in state.json, so past entries stay in the calendar.
+# Builds "HSV TV" calendar: where to watch every HSV men's and women's match.
+# Fixtures: FotMob team calendars. Exact broadcasters: FotMob TV guide (about 7 days ahead),
+# remembered in state.json. Matches further ahead get the expected broadcasters from the rights rules below.
 $ErrorActionPreference = "Stop"
-$teams = @{ "9790" = "HSV"; "1638021" = "HSV Frauen" }
+$UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+$teams = [ordered]@{ "9790" = "HSV"; "1638021" = "HSV Frauen" }
 $links = [ordered]@{
   "DAZN" = "https://www.dazn.com/de-DE"; "Magenta" = "https://www.magentasport.de"; "OneFootball" = "https://onefootball.com/de/home"
-  "Sky" = "https://www.sky.de/sport"; "WOW" = "https://www.wowtv.de/sport"; "RTL+" = "https://plus.rtl.de"; "RTL" = "https://plus.rtl.de"
+  "Sky" = "https://www.sky.de/sport"; "WOW" = "https://www.wowtv.de/sport"; "RTL" = "https://plus.rtl.de"
   "Prime Video" = "https://www.amazon.de/primevideo"; "Sat.1" = "https://www.joyn.de"; "Joyn" = "https://www.joyn.de"
   "ARD" = "https://www.ardmediathek.de/sport"; "Sportschau" = "https://www.sportschau.de/live"; "ZDF" = "https://www.zdf.de/sport"
   "NDR" = "https://www.ndr.de/sport"; "Sport1" = "https://www.sport1.de/tv-video"; "Sportdigital" = "https://www.sportdigital.de"
 }
 function Get-Link([string]$s) { foreach ($k in $links.Keys) { if ($s -like "$k*") { return $links[$k] } }; return $null }
 function Esc([string]$t) { $t.Replace('\','\\').Replace(';','\;').Replace(',','\,').Replace("`n",'\n') }
+function Short($list) {
+  $p = foreach ($t in $list) { $n = $t -replace ' Deutschland$','' -replace ' \(DE\)$',''; switch -Regex ($n) { '^Sky' { 'Sky' } '^RTL' { 'RTL+' } '^Sportdigital' { 'Sportdigital' } '^Magenta' { 'MagentaSport' } default { $n } } }
+  (@($p) | Select-Object -Unique) -join ', '
+}
+$tzId = if ($IsLinux -or $IsMacOS) { "Europe/Berlin" } else { "W. Europe Standard Time" }
+$berlin = [TimeZoneInfo]::FindSystemTimeZoneById($tzId)
+
+# Expected broadcasters by competition and local kickoff slot (season 2026/27, without guarantee).
+function Get-Expected([string]$team, [string]$comp, [DateTime]$local) {
+  $d = $local.DayOfWeek; $hm = $local.ToString("HH:mm")
+  if ($team -eq "HSV") {
+    switch -Regex ($comp) {
+      '^Bundesliga$' {
+        if ($d -eq 'Friday') { return @("Sky", "WOW") }
+        if ($d -eq 'Saturday' -and $hm -eq '15:30') { return @("Sky", "WOW", "DAZN (Konferenz)") }
+        if ($d -eq 'Saturday') { return @("Sky", "WOW") }
+        if ($d -eq 'Sunday') { return @("DAZN") }
+        return @("Sky", "WOW", "DAZN")
+      }
+      'DFB Pokal' { return @("Sky", "WOW", "evtl. ARD/ZDF") }
+    }
+  } else {
+    switch -Regex ($comp) {
+      'Frauen-Bundesliga' { if ($d -eq 'Monday') { return @("DAZN", "MagentaSport", "Sport1") }; return @("DAZN", "MagentaSport") }
+    }
+  }
+  return @()
+}
 
 New-Item -ItemType Directory -Force $OutDir | Out-Null
 $statePath = Join-Path $OutDir "state.json"
 $state = @{}
 if (Test-Path $statePath) { (Get-Content $statePath -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $state[$_.Name] = $_.Value } }
 
-$html = (Invoke-WebRequest -UseBasicParsing -Uri "https://www.fotmob.com/de/tv-guide/de" -UserAgent "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" -TimeoutSec 60).Content
+# 1) exact broadcasters from the TV guide
+$html = (Invoke-WebRequest -UseBasicParsing -Uri "https://www.fotmob.com/de/tv-guide/de" -UserAgent $UA -TimeoutSec 60).Content
 $found = 0
 foreach ($m in [regex]::Matches($html, '<script[^>]*application/ld\+json[^>]*>(.*?)</script>', 'Singleline')) {
   try { $data = $m.Groups[1].Value | ConvertFrom-Json } catch { continue }
@@ -30,7 +60,7 @@ foreach ($m in [regex]::Matches($html, '<script[^>]*application/ld\+json[^>]*>(.
     if ($o -isnot [pscustomobject]) { continue }
     if ($o.'@type' -eq 'SportsEvent' -and $o.homeTeam) {
       $ids = @($o.homeTeam.url, $o.awayTeam.url) | ForEach-Object { if ($_ -match '/teams/(\d+)/') { $Matches[1] } }
-      $team = $ids | Where-Object { $teams.ContainsKey($_) } | Select-Object -First 1
+      $team = $ids | Where-Object { $teams.Contains($_) } | Select-Object -First 1
       if ($team) {
         $tv = @([regex]::Matches(($o | ConvertTo-Json -Depth 20 -Compress), '"@type":"BroadcastService","name":"([^"]+)"') | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)
         $id = if ($o.url -match '#(\d+)') { $Matches[1] } else { $o.url }
@@ -43,34 +73,69 @@ foreach ($m in [regex]::Matches($html, '<script[^>]*application/ld\+json[^>]*>(.
   }
 }
 
-# drop entries older than 120 days
+# 2) all fixtures from the FotMob team calendars
 $cut = (Get-Date).ToUniversalTime().AddDays(-120)
+$matches2 = @{}
+foreach ($tid in $teams.Keys) {
+  $resp = Invoke-WebRequest -UseBasicParsing -Uri "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/$tid.ics" -UserAgent $UA -TimeoutSec 60
+  $ics = [Text.Encoding]::UTF8.GetString($resp.RawContentStream.ToArray())
+  $ics = $ics -replace "`r?`n[ `t]", ""
+  foreach ($v in [regex]::Matches($ics, 'BEGIN:VEVENT[\s\S]*?END:VEVENT')) {
+    $t = $v.Value
+    if ($t -notmatch 'UID:(\d+)-') { continue }; $id = $Matches[1]
+    if ($t -notmatch 'DTSTART:(\d{8}T\d{6})Z') { continue }
+    $s = [DateTime]::ParseExact($Matches[1], "yyyyMMddTHHmmss", [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::AssumeUniversal -bor [Globalization.DateTimeStyles]::AdjustToUniversal)
+    if ($s -lt $cut) { continue }
+    $sum = if ($t -match '(?m)^SUMMARY:(.*)$') { $Matches[1].Trim() } else { "" }
+    $sum = ($sum -replace '^[^\p{L}\d]+', '' -replace '\s+\(\d+\s*-\s*\d+\)\s*$', '').Trim() -replace '\\,', ','
+    $comp = if ($t -match '(?m)^DESCRIPTION:https?://\S+?\\n(.*)$') { $Matches[1].Trim() -replace '\\,', ',' } else { "" }
+    $url = if ($t -match '(?m)^URL:(\S+)') { $Matches[1] } else { "https://www.fotmob.com/match/$id" }
+    $matches2[$id] = [pscustomobject]@{ id = $id; team = $teams[$tid]; name = $sum; comp = $comp; start = $s; url = $url }
+  }
+}
+if ($matches2.Count -eq 0) { throw "No fixtures from FotMob team calendars - layout changed?" }
+# guide entries that are missing from the team calendars still count
+foreach ($k in $state.Keys) { if (-not $matches2.ContainsKey($k)) { $e = $state[$k]; $matches2[$k] = [pscustomobject]@{ id = $k; team = $e.team; name = $e.name; comp = ""; start = [DateTime]::Parse($e.start).ToUniversalTime(); url = $e.url } } }
+
+# drop old state entries
 foreach ($k in @($state.Keys)) { if ([DateTime]::Parse($state[$k].start).ToUniversalTime() -lt $cut) { $state.Remove($k) } }
 
 $now = (Get-Date).ToUniversalTime().ToString("yyyyMMddTHHmmssZ")
 $L = New-Object System.Collections.Generic.List[string]
 foreach ($hdr in "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//HSV TV//FotMob//DE","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:HSV TV","X-PUBLISHED-TTL:PT6H","REFRESH-INTERVAL;VALUE=DURATION:PT6H") { $L.Add($hdr) }
-foreach ($k in ($state.Keys | Sort-Object { $state[$_].start })) {
-  $e = $state[$k]
-  $s = [DateTime]::Parse($e.start).ToUniversalTime()
-  $tv = @($e.tv)
-  # short title: one name per provider (all Sky channels -> "Sky", RTL/RTL+ -> "RTL+", ...)
-  $prov = foreach ($t in $tv) { $n = $t -replace ' Deutschland$','' -replace ' \(DE\)$',''; switch -Regex ($n) { '^Sky' { 'Sky' } '^RTL' { 'RTL+' } '^Sportdigital' { 'Sportdigital' } default { $n } } }
-  $short = if ($tv.Count) { (@($prov) | Select-Object -Unique) -join ', ' } else { 'noch kein Sender bekannt' }
-  $desc = "$($e.team): $($e.name)`n`nSender / Streams:`n"
+$nExact = 0; $nExp = 0
+foreach ($mt in ($matches2.Values | Where-Object { $_.start -ge $cut } | Sort-Object start)) {
+  $local = [TimeZoneInfo]::ConvertTimeFromUtc($mt.start, $berlin)
+  $tbd = ($mt.start.Hour -eq 0 -and $mt.start.Minute -eq 0)   # FotMob uses 00:00 UTC when kickoff is not fixed yet
+  $known = $state[$mt.id]
+  $desc = "$($mt.team): $($mt.name)" + $(if ($mt.comp) { " ($($mt.comp))" } else { "" }) + "`n" + $(if ($tbd) { "Anstoss noch nicht angesetzt.`n" } else { "" }) + "`n"
+  if ($known -and @($known.tv).Count) {
+    $tv = @($known.tv); $title = "TV $($mt.team): " + (Short $tv); $nExact++
+    $desc += "Sender / Streams (laut TV-Programm):`n"
+  } else {
+    if ($tbd) {
+      $tv = if ($mt.team -eq "HSV" -and $mt.comp -eq "Bundesliga") { @("Sky", "WOW", "DAZN") } else { @(Get-Expected $mt.team $mt.comp ($mt.start.Date.AddHours(12))) }
+      $title = "TV $($mt.team) (Anstoss offen): " + $(if ($tv.Count) { (Short $tv) -replace ', DAZN$', ' oder DAZN' } else { "Sender noch offen" }); $nExp++
+    } else {
+      $tv = @(Get-Expected $mt.team $mt.comp $local)
+      if ($tv.Count) { $title = "TV $($mt.team) (vorauss.): " + (Short $tv); $nExp++ } else { $title = "TV $($mt.team): Sender noch offen" }
+    }
+    $desc += "Voraussichtliche Sender (nach TV-Rechten, wird ca. 7 Tage vorher genau eingetragen):`n"
+  }
   foreach ($t in $tv) { $u = Get-Link $t; $desc += "- $t" + $(if ($u) { " -> $u" } else { "" }) + "`n" }
-  $desc += "`nQuelle: FotMob TV-Programm (ohne Gewaehr)`n$($e.url)"
-  $L.Add("BEGIN:VEVENT"); $L.Add("UID:hsvtv-$k@fotmob"); $L.Add("DTSTAMP:$now")
-  $L.Add("DTSTART:" + $s.ToString("yyyyMMddTHHmmssZ")); $L.Add("DTEND:" + $s.AddHours(2).ToString("yyyyMMddTHHmmssZ"))
-  $L.Add("SUMMARY:" + (Esc ("TV " + $e.team + ": " + $short)))
-  $L.Add("DESCRIPTION:" + (Esc $desc)); $L.Add("URL:" + $e.url); $L.Add("TRANSP:TRANSPARENT"); $L.Add("END:VEVENT")
+  if (-not $tv.Count) { $desc += "- noch nicht bekannt`n" }
+  $desc += "`nQuelle: FotMob (ohne Gewaehr)`n$($mt.url)"
+  $L.Add("BEGIN:VEVENT"); $L.Add("UID:hsvtv-$($mt.id)@fotmob"); $L.Add("DTSTAMP:$now")
+  if ($tbd) { $L.Add("DTSTART;VALUE=DATE:" + $mt.start.ToString("yyyyMMdd")); $L.Add("DTEND;VALUE=DATE:" + $mt.start.AddDays(1).ToString("yyyyMMdd")) }
+  else { $L.Add("DTSTART:" + $mt.start.ToString("yyyyMMddTHHmmssZ")); $L.Add("DTEND:" + $mt.start.AddHours(2).ToString("yyyyMMddTHHmmssZ")) }
+  $L.Add("SUMMARY:" + (Esc $title)); $L.Add("DESCRIPTION:" + (Esc $desc)); $L.Add("URL:" + $mt.url); $L.Add("TRANSP:TRANSPARENT"); $L.Add("END:VEVENT")
 }
 $L.Add("END:VCALENDAR")
+# fold at 73 UTF-16 chars without splitting surrogate pairs
 $sb = New-Object System.Text.StringBuilder
-foreach ($line in $L) { $r = $line; $f = $true; while ($r.Length -gt 73) { [void]$sb.Append($(if ($f) {''} else {' '}) + $r.Substring(0,73) + "`r`n"); $r = $r.Substring(73); $f = $false }; [void]$sb.Append($(if ($f) {''} else {' '}) + $r + "`r`n") }
+foreach ($line in $L) { $r = $line; $f = $true; while ($r.Length -gt 73) { $n = 73; if ([char]::IsHighSurrogate($r[$n-1])) { $n-- }; [void]$sb.Append($(if ($f) {''} else {' '}) + $r.Substring(0,$n) + "`r`n"); $r = $r.Substring($n); $f = $false }; [void]$sb.Append($(if ($f) {''} else {' '}) + $r + "`r`n") }
 $enc = New-Object System.Text.UTF8Encoding($false)
 [System.IO.File]::WriteAllText((Join-Path $OutDir "hsv-tv.ics"), $sb.ToString(), $enc)
 $json = [pscustomobject]@{}; foreach ($k in ($state.Keys | Sort-Object)) { $json | Add-Member -NotePropertyName $k -NotePropertyValue $state[$k] }
 [System.IO.File]::WriteAllText($statePath, ($json | ConvertTo-Json -Depth 5), $enc)
-"found $found HSV matches in guide, $($state.Count) in calendar"
-if ($found -eq 0 -and $html -notmatch 'SportsEvent') { throw "FotMob page had no event data - layout changed?" }
+"guide: $found HSV matches; calendar: $($L.Where({$_ -eq 'BEGIN:VEVENT'}).Count) matches ($nExact exact, $nExp expected)"
